@@ -1,0 +1,59 @@
+INTERVIEWER:
+Thanks for taking the time today. I know we’re supposed to focus on the healthcare data system, but maybe the best place to start is just… how it feels to use it day to day. Or maybe that’s already getting into one of the issues you mentioned earlier.
+
+CLIENT:
+Right, and I’m not sure whether that’s a “feels” issue or a structural one. Because when I say it feels brittle, I don’t necessarily mean emotionally brittle — I mean in the sense that small changes ripple out in ways we didn’t anticipate. Which I think you were also alluding to when you talked about fragility versus flexibility.
+
+INTERVIEWER:
+Exactly, although I don’t know if I’d separate those two as cleanly as that. When clinicians say the system is “hard to trust,” sometimes they’re talking about uptime or latency, and sometimes they’re talking about whether the patient record they’re seeing is the most current version. And those blur together in practice.
+
+CLIENT:
+Yes, and that blurring is part of the concern — or at least part of how concerns get misinterpreted internally. Someone hears “trust” and assumes security, someone else hears it and assumes usability. And then we end up addressing neither properly. I think you mentioned something similar in your pre-interview notes.
+
+INTERVIEWER:
+I did, though I might have framed it as an alignment issue rather than a trust issue. But maybe that’s just semantics. For example, when audit logs lag behind real-time updates, is that a compliance problem or a workflow problem? Depending on who answers, you get a very different remediation plan.
+
+CLIENT:
+And sometimes the remediation itself creates a new risk. Adding more verification steps, more confirmations, more “are you sure?” dialogs — those were introduced because of prior incidents, but they also slow clinicians down. Which then leads to workarounds, which then reintroduce risk. It’s a loop.
+
+INTERVIEWER:
+That loop came up in other interviews as well, although not everyone framed it as a loop. Some described it as “death by safety.” Others just said the system feels heavy. But the underlying mechanism sounds similar to what you’re describing, unless I’m projecting.
+
+CLIENT:
+No, that’s fair. Though I’d add that some of the heaviness comes from historical decisions. The system wasn’t designed as a single coherent platform — it accreted. So when we talk about data consistency or real-time access, we’re really talking about how many translations the data goes through before it reaches the user.
+
+INTERVIEWER:
+Which raises the question of ownership, right? When data is wrong — or even just late — who is responsible? The integration team? The vendor? The hospital IT department? That ambiguity seems to make people nervous, even if they can’t articulate it as a formal concern.
+
+CLIENT:
+Yes, and nervousness affects behavior. People double-check things they wouldn’t otherwise double-check, or they stop relying on certain fields altogether. And then later, when leadership asks why a particular dataset isn’t being used, the answer isn’t “it’s inaccurate,” it’s “it just doesn’t feel reliable.” Which sounds subjective, but it’s grounded in experience.
+
+INTERVIEWER:
+That’s interesting, because earlier you said the system’s issues aren’t really about feelings — but here the feeling seems to be a signal. Or maybe it’s a proxy for something harder to measure, like silent failure modes.
+
+CLIENT:
+I don’t think those are contradictory. Feelings emerge from repeated exposure to edge cases. If a medication list is wrong once, that’s a bug. If it’s wrong intermittently, that’s a pattern, and people internalize that pattern even if they can’t point to logs or timestamps.
+
+INTERVIEWER:
+And intermittent issues are notoriously hard to prioritize, because they don’t spike dashboards. Which then feeds back into the perception that concerns aren’t being taken seriously. I’ve heard that complaint framed as “governance,” but it could just as easily be framed as observability.
+
+CLIENT:
+Right, and governance can feel abstract to frontline users. They don’t see the committees or the risk registers; they see that a patient transfer didn’t sync correctly. So when we tell them, “This is being addressed at the governance level,” it doesn’t map cleanly to their lived experience.
+
+INTERVIEWER:
+Which might explain why some people bypass official channels and raise concerns informally. That can look like resistance, but it might actually be an adaptation. Or, depending on perspective, it might be introducing yet another data quality risk.
+
+CLIENT:
+Exactly. And that’s why it’s hard to say where a concern originates. Is it a user problem, a system problem, or an organizational problem? Often it’s all three, layered on top of each other. By the time it surfaces in an interview like this, it’s already been reframed several times.
+
+INTERVIEWER:
+So when we later code this conversation and try to tag “client concerns” versus “interviewer prompts,” we might be oversimplifying something that’s inherently entangled.
+
+CLIENT:
+I would agree with that — though I realize by agreeing, I’m also echoing your framing. Which kind of proves the point, doesn’t it?
+
+INTERVIEWER:
+It does. And I suppose that ambiguity is itself a finding, even if it’s an inconvenient one.
+
+CLIENT:
+Inconvenient, but probably more accurate than a clean list of issues attributed to neat categories — or neat speakers.
